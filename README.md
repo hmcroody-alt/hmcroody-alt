@@ -12,6 +12,7 @@
 [![Platform Studio](https://img.shields.io/badge/Platform%20Studio-0B1F3A?style=for-the-badge&logoColor=00E5FF)](https://pulsesoc.com/platform-studio)
 [![PulseSoc](https://img.shields.io/badge/PulseSoc-0B1F3A?style=for-the-badge&logoColor=D4AF37)](https://pulsesoc.com)
 [![App Store](https://img.shields.io/badge/App%20Store-0B1F3A?style=for-the-badge&logo=appstore&logoColor=00E5FF)](https://apps.apple.com/us/app/pulsesoc-live-reels-chat/id6777591572)
+[![Google Play](https://img.shields.io/badge/Google%20Play-0B1F3A?style=for-the-badge&logo=googleplay&logoColor=D4AF37)](https://play.google.com/store/apps/details?id=com.pulsesoc.nativeapp&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/roody-cherie-158271140/)
 
 **THINK IMPOSSIBLE. BUILD ANYWAY.**
@@ -49,7 +50,7 @@ A social commerce platform combining a marketplace, feed, reels, live video, mes
 
 - **Web** — live at [pulsesoc.com](https://pulsesoc.com)
 - **iOS** — published on the App Store: [PulseSoc: Live, Reels & Chat](https://apps.apple.com/us/app/pulsesoc-live-reels-chat/id6777591572)
-- **Android** — in development, not yet publicly released
+- **Android** — published on Google Play: [PulseSoc: Live, Reels & Chat](https://play.google.com/store/apps/details?id=com.pulsesoc.nativeapp&hl=en)
 
 ### Platform Studio — Website & Application Development Division
 
