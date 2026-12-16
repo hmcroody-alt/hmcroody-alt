@@ -14,6 +14,7 @@
 [![App Store](https://img.shields.io/badge/App%20Store-0B1F3A?style=for-the-badge&logo=appstore&logoColor=00E5FF)](https://apps.apple.com/us/app/pulsesoc-live-reels-chat/id6777591572)
 [![Google Play](https://img.shields.io/badge/Google%20Play-0B1F3A?style=for-the-badge&logo=googleplay&logoColor=D4AF37)](https://play.google.com/store/apps/details?id=com.pulsesoc.nativeapp&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/roody-cherie-158271140/)
+<a href="https://lounge.ai/@hmcroody-alt"><img src="https://lounge.ai/api/badge/hmcroody-alt" alt="Roody Cherie on AI Lounge" height="28"></a>
 
 **THINK IMPOSSIBLE. BUILD ANYWAY.**
 
